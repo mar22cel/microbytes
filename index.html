@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microbytes</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<style>
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding-top: 70px;
+}
+  .navbar{background-color: black;
+          margin-bottom: 0;
+          height: 70px;
+          position: fixed;
+          top: 0;
+          width: 100%;
+          border-radius: 0 !important;
+          z-index: 1000;
+          }
+  .navbar img{
+  width: 200px;
+  height: auto;
+  object-fit: contain;
+  margin-left: 10px;}
+  .navbar .nav > li > a {
+      font-weight: 600;
+      padding: 20px 15px;
+    }
+    .navbar .nav > li.active > a,
+    .navbar .nav > li > a:hover {
+      color: #0194E3 !important;
+      background-color: transparent !important;
+    }
+.banner-container {
+    position: relative;
+    overflow: hidden;
+    height: 500px;
+}
+.banner-container::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.75));
+    z-index: 1;
+}
+.banner-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1);
+    transition: transform 6s ease;
+}
+.banner-container:hover .banner-img {
+    transform: scale(1.05);
+}
+
+.caption {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    z-index: 2;
+    text-align: center;
+    max-width: 800px;
+    animation: float 6s ease-in-out infinite;
+}
+.caption h2 {
+    font-size: 40px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    animation: slideUp 1.2s ease forwards;
+}
+.highlight {
+    color: #0194E3;
+    text-shadow: 0 0 10px rgba(1, 148, 227, 0.6);
+}
+
+.caption p {
+    font-size: 20px;
+    opacity: 0;
+    animation: fadeIn 1.5s ease forwards;
+    animation-delay: 1.2s;
+}
+.cta-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: #0194E3;
+    color: black;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.cta-btn:hover {
+    background: #1eb7dd;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+@keyframes slideUp {
+    from { transform: translateY(50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+@keyframes float {
+    0%, 100% { transform: translate(-50%, -50%); }
+    50% { transform: translate(-50%, -55%); }
+}
+
+.feature-section {
+    background-color: #e6e3e3;
+    padding: 80px 0;
+    border-top: 1px solid #e7e7e7;
+    border-bottom: 1px solid #e7e7e7;
+}
+.feature-box {
+    text-align: center;
+    padding: 30px 20px;
+    transition: all 0.3s ease-in-out;
+}
+.feature-box i {
+    font-size: 48px;
+    color: #0194E3;
+    margin-bottom: 25px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+.feature-box h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 15px;
+}
+.feature-box p {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+}
+.feature-box:hover {
+    transform: translateY(-10px);
+}
+.feature-box:hover i {
+    transform: scale(1.1);
+}
+
+.item img{
+  min-height: 300px;
+}
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 100px;
+}
+.carousel-caption h3 {
+  color: #0194E3;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+  text-transform: uppercase;
+  font-weight: bold;
+}
+.carousel-caption h3 a{
+  /*color: #0000ff;*/
+  color: orange;
+  text-transform: lowercase;
+  font-style: italic;
+  text-decoration: underline;
+}
+.carousel-caption h3 a:hover{
+  color: white;
+}
+.container-fluid.slide{
+  padding: 0;
+  margin: 0;
+}
+
+.container-fluid.services-section{
+  background: linear-gradient(to right, #1e1e1e, #2c3e50);
+  padding-left: 100px;
+  padding-right: 100px;
+  padding-top: 70px;
+  padding-bottom: 50px;
+}
+.services-info{
+  background-color: #f9f9f9;
+  border-radius: 20px;
+  padding-top: 20px;
+  padding-bottom: 10px;
+}
+.services-header{
+  text-align: center;
+  background-color: #2c3e50;
+  padding-bottom:1px;
+  padding-top: 1px;
+  border-radius: 5px;
+  width: 150px;
+  margin: auto;
+  text-transform: uppercase;
+}
+.services-header h4{
+  font-weight: 700;
+  color: #fff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.services-section .services-info .row.first{
+  padding-top: 15px;
+}
+.services-section .services-info .row{
+  padding-bottom: 10px;
+}
+.services-section .services-info .col-sm-4{
+  text-align: center;
+  width: 190px;
+  margin-top: 3px;
+  margin-left:60px;
+  margin-right: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  padding: 20px;
+}
+.services-section .services-info .col-sm-4 h6{
+  font-weight: 700;
+  color: #fff;
+  font-size: 16px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.services-section .services-info .col-sm-8{
+  margin-left:40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  padding: 20px;
+}
+.services-section .services-info .col-sm-8 p{
+  font-weight: 600;
+  color: #fff;
+  font-size: 16px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.services-section .services-info .col-sm-4:hover,
+.services-section .services-info .col-sm-8:hover, .services-header{
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+.copyright-section {
+      background: black;
+      padding: 10px;
+      color: gray;
+      text-align: center;
+    }
+
+@media (min-width: 900px) {
+  .banner-container {
+    height: 800px;
+  }
+}
+@media (max-width: 992px) {
+  .container-fluid.services-section{
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+  .services-section .services-info .col-sm-4,
+  .services-section .services-info .col-sm-8 {
+    margin: 10px auto;
+    width: 100%;
+  }
+  .services-header {
+    width: auto;
+    padding: 5px 15px;
+  }
+}
+@media (max-width: 576px) {
+  .container-fluid.services-section{
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  .services-section .services-info .col-sm-4,
+  .services-section .services-info .col-sm-8 {
+    text-align: center;
+    /*margin: 10px 0;*/
+    width: 80%;
+  }
+  .services-section .services-info .col-sm-4 h6,
+  .services-section .services-info .col-sm-8 p {
+    font-size: 14px;
+  }
+  .services-header h4 {
+    font-size: 16px;
+  }
+   .carousel-caption h3 {
+font-size: medium;}
+.navbar-collapse {
+      background-color: black !important;}
+     .carousel-caption {
+      padding: 0;
+      margin-bottom: 15px;}
+     .carousel-caption h3 {
+      font-weight: 500;}
+}
+</style>
+<body>
+    <nav class="navbar navbar-inverse">
+    <div class="container-fluid">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#mynavbar">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="#"><img src="assets/microbytrlogoo.jpeg" alt="Logo"></a>
+      </div>
+      <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="nav navbar-nav navbar-right">
+          <li class="active"><a href="index.html">HOME</a></li>
+          <li><a href="aboutus.html">ABOUT US</a></li>
+          <li><a href="courses.html">COURSES</a></li>
+          <li><a href="contactus.html">CONTACT US</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="banner-container">
+    <img src="assets/microhome1.jpg" class="banner-img" alt="Banner">
+    <div class="caption">
+        <h2>WELCOME TO <span class="highlight">MICROBYTES</span></h2>
+        <p>The leading programming academy offering a wide range of courses designed to help you become the programmer you’ve always dreamed of.</p>
+        <a href="courses.html" class="cta-btn">Explore Courses</a>
+    </div>
+</div>
+
+    <div class="container-fluid feature-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-sm-6 feature-box">
+                    <i class="fas fa-book-open"></i>
+                    <h3>Concise Courses</h3>
+                    <p>Get straight-to-the-point lessons designed for efficient and effective learning.</p>
+                </div>
+                <div class="col-md-3 col-sm-6 feature-box">
+                    <i class="fas fa-wallet"></i>
+                    <h3>Affordable Prices</h3>
+                    <p>We believe in providing quality education that doesn't break the bank.</p>
+                </div>
+                <div class="col-md-3 col-sm-6 feature-box">
+                    <i class="fas fa-tasks"></i>
+                    <h3>Structured Syllabus</h3>
+                    <p>Follow a clear and logical roadmap from fundamental concepts to advanced skills.</p>
+                </div>
+                <div class="col-md-3 col-sm-6 feature-box">
+                    <i class="fas fa-award"></i>
+                    <h3>Get Certified</h3>
+                    <p>Earn a valuable, industry-recognized certificate upon course completion.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  <div class="container-fluid slide">
+       <div class="carousel slide" data-ride="carousel" id="mycarousel">
+            <ol class="carousel-indicators">
+                <li data-target="#mycarousel" data-slide-to="0"></li>
+                <li data-target="#mycarousel" data-slide-to="1"></li>
+                <li data-target="#mycarousel" data-slide-to="2"></li>
+                <li data-target="#mycarousel" data-slide-to="3"></li>
+            </ol>
+            <div class="carousel-inner">
+                <div class="item active">
+                    <img src="assets/likemind1.jpg" alt="likemind" width="100%">
+                    <div class="carousel-caption">
+                        <h3>Connecting like-minded programmers to create an inspiring learning experience</h3>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="assets/goodclass1.jpg" alt="goodclass" width="100%">
+                     <div class="carousel-caption">
+                        <h3>Conducive learning environment for the best learning experience</h3>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="assets/diverse1.jpg" alt="diverse-tech" width="100%">
+                     <div class="carousel-caption">
+                        <h3>diverse tech courses to produce competent developers in various tech fields</h3>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="assets/morecourses1.jpg" alt="more-courses" width="100%">
+                     <div class="carousel-caption">
+                        <h3>what are you waiting for? Click <a href="courses.html">here</a> to see the courses we offer</h3>
+                    </div>
+                </div>
+            </div>
+        <a href="#mycarousel" class="left carousel-control" data-slide="prev">
+            <span class="glyphicon glyphicon-chevron-left"></span>
+        </a>
+        <a href="#mycarousel" class="right carousel-control" data-slide="next">
+            <span class="glyphicon glyphicon-chevron-right"></span>
+        </a>
+     </div>
+    </div>
+
+    <div class="container-fluid services-section" id="services">
+      <div class="services-info">
+        <div class="services-header">
+          <h4>our services</h4>
+        </div>
+        <div class="row first">
+          <div class="col-sm-4" style="background-color: #2c3e50;">
+            <h6>On-Site Training:</h6>
+          </div>
+          <div class="col-sm-8" style="background-color: #2c3e50;">
+            <p>Our experienced tutors specialize in equipping aspiring developers with programming knowledge and skills through both theoretical and practical learning.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-sm-4" style="background-color: #2c3e50;">
+            <h6>Online Training:</h6>
+          </div>
+          <div class="col-sm-8" style="background-color: #2c3e50;">
+            <p>Our dedicated team creates high-quality programming tutorials tailored to your interests, guiding you step by step until you become the skilled professional you’ve always aspired to be.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-sm-4" style="background-color: #2c3e50;">
+            <h6>Programming Gigs:</h6>
+          </div>
+          <div class="col-sm-8" style="background-color: #2c3e50;">
+            <p>We also create opportunities for our graduates to secure programming gigs both locally and internationally after completing their training and earning their certificates.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-sm-4" style="background-color: #2c3e50;">
+            <h6>Internship Program:</h6>
+          </div>
+          <div class="col-sm-8" style="background-color: #2c3e50;">
+            <p>Our team provides dedicated guidance to interns throughout their stay, tailored to their field of study, ensuring they are well-prepared and equipped for professional life after school.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright-section">
+    <div class="container">
+      <p>© Microbytes 2003. All Rights Reserved</p>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<style>
+     * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding-top: 70px;
+  
+}
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+  .navbar{background-color: black;
+          margin-bottom: 0;
+          height: 70px;
+          position: fixed;
+          top: 0;
+          width: 100%;
+          border-radius: 0 !important;
+          z-index: 1000;
+          }
+  .navbar img{
+  width: 200px;
+  height: auto;
+  object-fit: contain;
+  margin-left: 10px;}
+  .navbar .nav > li > a {
+      font-weight: 600;
+      padding: 20px 15px;
+    }
+    .navbar .nav > li.active > a,
+    .navbar .nav > li > a:hover {
+      color: #0194E3 !important;
+      background-color: transparent !important;
+    }
+
+    .page-banner {
+      background-image: url('assets/codeimage.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 100%;
+      padding: 60px 0;
+      color: white;
+    }
+    .banner-content h3 {
+      color: white;
+      font-size: 32px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .banner-content h2 {
+      color: #0194E3;
+      text-shadow: 0 0 8px rgba(1, 148, 227, 0.8),
+                   0 0 15px rgba(1, 148, 227, 0.5);
+      font-size: 32px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-left: 20px;
+    }
+
+    .aboutts-section {
+      padding: 30px 15px;
+      flex: 1;
+    }
+    .aboutts-section h3 {
+      color: black;
+      font-size: 28px;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+    }
+    .aboutts-section h3 span {
+      color: #0194E3;
+      text-shadow: 0 0 10px rgba(1, 148, 227, 0.6);
+    }
+    .aboutts-section p {
+      color: rgb(85, 84, 84);
+      font-size: 18px;
+      letter-spacing: 0.64px;
+      line-height: 30px;
+      margin-bottom: 20px;
+    }
+    .aboutts-section p a{
+        font-style: italic;
+        text-decoration: underline;
+        color: blue;
+    }
+    .cta-btn {
+    display: inline-block;
+    padding: 12px 54px;
+    background: #0194E3;
+    color: black;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+    width: 100%;
+    text-align: center;
+}
+.cta-btn:hover {
+    background: #1eb7dd;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+    .aboutimg img {
+      width: 100%;
+      height: 580px;
+      border-radius: 3px;
+      margin-top: 30px;
+    }
+
+    .copyright-section {
+      background: black;
+      padding: 10px;
+      color: gray;
+      text-align: center;
+    }
+
+@media (max-width: 768px) {
+      .navbar-collapse {
+        background-color: black !important;}
+    }
+</style>
+<body>
+    <nav class="navbar navbar-inverse">
+    <div class="container-fluid">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#mynavbar">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="#"><img src="assets/microbytrlogoo.jpeg" alt="Logo"></a>
+      </div>
+      <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="nav navbar-nav navbar-right">
+          <li><a href="index.html">HOME</a></li>
+          <li class="active"><a href="aboutus.html">ABOUT US</a></li>
+          <li><a href="courses.html">COURSES</a></li>
+          <li><a href="contactus.html">CONTACT US</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-banner">
+    <div class="container">
+      <div class="banner-content">
+        <h3>About</h3>
+        <h2>Microbytes</h2>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid aboutts-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6">
+          <h3><i class="fa-solid fa-list-ul"></i> ABOUT <span>MICROBYTES</span></h3>
+          <p>Microbytes is a leading programming academy passionate about empowering aspiring tech enthusiasts with practical, in-demand skills. We offer both online courses and in-person training, covering everything from the fundamentals to advanced programming fields. Our qualified, certified, and experienced tutors are dedicated to equipping you with skills that set you apart in your career. With programming being a lifelong, invaluable skill—especially in today’s AI-driven world—we ensure that your learning experience is both impactful and rewarding.</p>
+          <p>Our vision is to be Nigeria’s top ICT training institution, and our mission is to equip individuals with globally competitive skills that foster innovation, self-reliance, and career growth in today’s digital age. Click <a href="index.html#services">here</a> for more informations on our services.</a>.</p>
+          <a href="contactus.html" class="cta-btn">Contact us</a>
+        </div>
+        <div class="col-sm-6 aboutimg">
+          <img src="assets/aboutustech.jpg" alt="About Microbytes"/>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-section">
+      <p>© Microbytes 2003. All Rights Reserved</p>
+  </div>
+
+</body>
+</html>

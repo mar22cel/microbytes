@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding-top: 70px;
+}
+
+  .navbar{background-color: black;
+          margin-bottom: 0;
+          height: 70px;
+          position: fixed;
+          top: 0;
+          width: 100%;
+          border-radius: 0 !important;
+          z-index: 1000;
+          }
+  .navbar img{
+  width: 200px;
+  height: auto;
+  object-fit: contain;
+  margin-left: 10px;}
+  .navbar .nav > li > a {
+      font-weight: 600;
+      padding: 20px 15px;
+    }
+    .navbar .nav > li.active > a,
+    .navbar .nav > li > a:hover {
+      color: #0194E3 !important;
+      background-color: transparent !important;
+    }
+
+    .page-banner {
+      background-image: url('assets/codeimage.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 100%;
+      padding: 60px 0;
+      color: white;
+    }
+    .banner-content h3 {
+      color: white;
+      font-size: 32px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .banner-content h2 {
+      color: #0194E3;
+      text-shadow: 0 0 8px rgba(1, 148, 227, 0.8),
+      0 0 15px rgba(1, 148, 227, 0.5);
+      font-size: 32px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-left: 20px;
+    }
+
+    .courses{
+      background-color: #f9f9f9;
+      padding-top: 30px;
+      padding-bottom: 10px;
+    }
+    .courses h1{
+      margin-left: 60px;
+      text-transform: uppercase;
+      font-weight: 600;
+      font-size: 32px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      padding-bottom: 20px;
+    }
+    .courses h1 span{
+      color: #0194E3;
+      text-shadow: 0 0 10px rgba(1, 148, 227, 0.6);
+    }
+    .row.info {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  margin: 20px 15px;
+  transition: all 0.3s ease-in-out;
+  border: 1px solid #f0f0f0;
+}
+.row.info:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 204, 255, 0.2);
+}
+.row.info img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-right: 3px solid #0194E3;
+}
+.courses .info h4 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+.courses .info h4 a {
+  color: #222;
+  font-weight: 700;
+  transition: color 0.3s;
+}
+.courses .info h4 a:hover {
+  color: #0194E3;
+}
+.courses .info ul {
+  padding-left: 20px;
+  margin-bottom: 10px;
+  list-style: none;
+  padding-left: 0;
+}
+.courses .info ul li {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+  position: relative;
+}
+.courses .info ul li::before {
+  content: "✔";
+  color: #0194E3;
+  margin-right: 8px;
+}
+.courses .info h5 {
+  font-size: 16px;
+  color: #0194E3;
+  font-weight: bold;
+  margin-top: 15px;
+  text-transform: uppercase;
+  text-align: right;
+}
+.courses .info {
+  padding: 20px;
+}
+
+.copyright-section {
+      background: black;
+      padding: 10px;
+      color: gray;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .navbar-collapse {
+      background-color: black !important;}
+     }
+</style>
+<body>
+    <nav class="navbar navbar-inverse">
+    <div class="container-fluid">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#mynavbar">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="#"><img src="assets/microbytrlogoo.jpeg" alt="Logo"></a>
+      </div>
+      <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="nav navbar-nav navbar-right">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="aboutus.html">ABOUT US</a></li>
+          <li class="active"><a href="courses.html">COURSES</a></li>
+          <li><a href="contactus.html">CONTACT US</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-banner">
+    <div class="container">
+      <div class="banner-content">
+        <h3>Our</h3>
+        <h2>Courses</h2>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid courses">
+    <h1>
+      <i class="fas fa-list-ul"></i> course <span>catalog</span>
+    </h1>
+    <div class="row info">
+      <div class="col-sm-4">
+        <img src="assets/computing.webp" alt="">
+      </div>
+      <div class="col-sm-8">
+        <h4><a href="contactus.html">diploma in desktop publishing (dtp)</a></h4>
+        <div class="row">
+                    <div class="col-sm-6">
+                        <ul>
+                          <li>General Computing</li>
+                          <li>Keyboard Mastering </li>
+                          <li>Word Pad</li>
+                          <li>Microsoft Word</li>
+                        </ul>
+                    </div>
+                     <div class="col-sm-6">
+                       <ul>
+                        <li>Microsoft Power point</li>
+                        <li>Corel Draw</li>
+                        <li>Adobe Photoshop</li>
+                        <li>Intro To Internet</li>
+                       </ul>
+                    </div>
+                </div>
+                <h5>duration:4 months</h5>
+      </div>
+    </div>
+
+        <div class="row info">
+      <div class="col-sm-4">
+        <img src="assets/computer-sci2.jpeg" alt="">
+      </div>
+      <div class="col-sm-8">
+        <h4><a href="contactus.html">diploma in computer science (dcs)</a></h4>
+        <div class="row">
+                    <div class="col-sm-6">
+                        <ul>
+                          <li>General Computing</li>
+                          <li>Microsoft Excel</li>
+                          <li>Microsoft Access</li>
+                        </ul>
+                    </div>
+                     <div class="col-sm-6">
+                       <ul>
+                        <li>Adobe Pademaker</li>
+                        <li>Adobe Photoshop</li>
+                        <li>Intro To Internet</li>
+                       </ul>
+                    </div>
+                </div>
+                <h5>duration:5 months</h5>
+      </div>
+    </div>
+
+        <div class="row info">
+      <div class="col-sm-4">
+        <img src="assets/computer-eng.webp" alt="">
+      </div>
+      <div class="col-sm-8">
+        <h4><a href="contactus.html">diploma in computer engineering (dce)</a></h4>
+        <div class="row">
+                    <div class="col-sm-6">
+                        <ul>
+                          <li>General Computing</li>
+                          <li>Keyboard Mastering</li>
+                          <li>Workshop Processing I</li>
+                          <li>Semi Conductor</li>
+                        </ul>
+                    </div>
+                     <div class="col-sm-6">
+                       <ul>
+                        <li>Electronic</li>
+                        <li>Workshop Processing II</li>
+                        <li>Computer Maintenance</li>
+                        <li>System Troubleshooting</li>
+                       </ul>
+                    </div>
+                </div>
+                <h5>duration:4 months</h5>
+      </div>
+    </div>
+
+    <div class="row info">
+      <div class="col-sm-4">
+        <img src="assets/web-dev1.webp" alt="">
+      </div>
+      <div class="col-sm-8">
+        <h4><a href="contactus.html">web design/development (coding)</a></h4>
+        <div class="row">
+                    <div class="col-sm-6">
+                        <ul>
+                          <li>HTML</li>
+                          <li>CSS</li>
+                          <li>Javascript</li>
+                          <li>Version Control</li>
+                        </ul>
+                    </div>
+                     <div class="col-sm-6">
+                       <ul>
+                        <li>PHP</li>
+                        <li>Python</li>
+                        <li>C++</li>
+                        <li>Deep Learning</li>
+                       </ul>
+                    </div>
+                </div>
+                <h5>duration:6 months</h5>
+      </div>
+    </div>
+
+    <div class="row info">
+      <div class="col-sm-4">
+        <img src="assets/graphic-design1.webp" alt="">
+      </div>
+      <div class="col-sm-8">
+        <h4><a href="contactus.html">graphic design</a></h4>
+        <div class="row">
+                    <div class="col-sm-6">
+                        <ul>
+                          <li>Canvas</li>
+                          <li>Pixabay & Freepik</li>
+                          <li>Photoshop (3D & Mockup)</li>
+                        </ul>
+                    </div>
+                     <div class="col-sm-6">
+                       <ul>
+                        <li>Motion Graphic</li>
+                        <li>UI/UX Design</li>
+                        <li>Logo Design</li>
+                       </ul>
+                    </div>
+                </div>
+                <h5>duration:3 months</h5>
+      </div>
+    </div>
+
+    <div class="row info">
+      <div class="col-sm-4">
+        <img src="assets/web-design2.webp" alt="">
+      </div>
+      <div class="col-sm-8">
+        <h4><a href="contactus.html">web design/development (wordpress)</a></h4>
+        <div class="row">
+                    <div class="col-sm-6">
+                        <ul>
+                          <li>WordPress Essentials</li>
+                          <li>Wordpress Development</li>
+                          <li>WordPress SEO</li>
+                        </ul>
+                    </div>
+                     <div class="col-sm-6">
+                       <ul>
+                        <li>ECommerce Website (WordPress)</li>
+                        <li>Company Website (WordPress)</li>
+                        <li>Blog Website (WordPress)</li>
+                       </ul>
+                    </div>
+                </div>
+                <h5>duration:4 months</h5>
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-section">
+    <div class="container">
+      <p>© Microbytes 2003. All Rights Reserved</p>
+    </div>
+  </div>
+  
+</body>
+</html>
